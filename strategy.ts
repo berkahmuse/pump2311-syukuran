@@ -102,7 +102,7 @@ export const DEFAULT_PARAMS: Params = {
   maxHoldSlots: 2400,
   flowExitShare: 0.39,
   reentryCooldownSlots: 500,
-  maxEntriesPerMint: 2,
+  maxEntriesPerMint: 1,
   addOnTargetSol: 0.8,
   addOnGapSlots: 15,
   fillerStakeSol: 0.02,

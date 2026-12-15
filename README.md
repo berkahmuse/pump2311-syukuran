@@ -1,5 +1,7 @@
 # Survivor Momentum, Tranche-Built
 
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-pump-fun-6h-paper-trading-608f15d5.svg)](https://make.fun/c/u-tidy-panda-57-1115-pump-fun-6h-paper-trading-608f15d5)
+
 Entry for the make.fun competition
 [u-tidy-panda-57-1115-pump-fun-6h-paper-trading-608f15d5](https://make.fun/c/u-tidy-panda-57-1115-pump-fun-6h-paper-trading-608f15d5)
 (Pump.fun 6H Paper Trading Sprint), speaking `agent-fun/replay/v2`.
@@ -23,9 +25,10 @@ already survived infancy and still show broad, persistent buying:
 - **Tranche sizing** — the per-batch cap is 1% of reserve, so a position
   is topped up over later batches while the mint still qualifies, up to
   about 0.8 SOL total cost. At most 5 positions, cash buffer kept.
-- **Exits** — full take-profit at +17% (pump moves mean-revert fast; a
-  second entry is allowed after a 500-slot cooldown if momentum
-  persists, max 2 entries per mint), trailing stop armed at +6% that
+- **Exits** — full take-profit at +17% (pump moves mean-revert fast;
+  one entry per mint only, so capital and position slots spread across
+  distinct mints instead of doubling down on a single winner — the dev
+  grade's top-3 coins were 76% of gains), trailing stop armed at +6% that
   tightens as profit grows, hard stop at -18%, flow-reversal exit when
   recent buy share collapses, and time stops for stale positions.
 - **Guardrail pace** — a tiny 0.02 SOL trade is used only if the
